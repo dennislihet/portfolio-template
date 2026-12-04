@@ -9,22 +9,22 @@ header {
 }
 
 header h1 {
-    color: #1e3a8a;
+    color: #ff002b;
 }
 
 nav li a {
-    color: #1e3a8a;
-    padding: 3px;
+    color: #ff002b;
+    padding: auto;
     margin: auto;
 }
 
 nav li.current a {
-    background-color: #1e3a8a;
+    background-color: #ff002b;
     color: #ffffff;
 }
 
 main {
-    width: 90%;
+    width: 100%;
     max-width: 900px;
     margin: auto;
 }
@@ -34,7 +34,7 @@ main {
 }
 
 .card h2 {
-    color: #1e3a8a;
+    color: #ff002b;
 }
 
 .card p {
@@ -57,17 +57,17 @@ main {
 }
 
 .skills-list li {
-    background-color: #1e3a8a;
+    background-color: #ff002b;
     color: #ffffff;
 }
 
 .btn {
-    background-color: #3b82f6;
+    background-color: #ffffff;
     color: #ffffff;
 }
 
 footer {
-    background-color: #1e3a8a;
+    background-color: #ff002b;
     color: #ffffff;
     text-align: center;
 }
@@ -78,6 +78,5 @@ footer a {
 
 nav ul {
     list-style-type: none;
-    display: flex;
     justify-content: center;
 }
